@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="113" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
+    <author>OGW</author>
+    <version>1.0.0.0</version>
+
+    <title>
+        <en>Curve View</en>
+        <de>KurvenBlick</de>
+        <fr>Regard Virage</fr>
+    </title>
+
+    <description>
+        <en><![CDATA[The interior camera looks into the curve while steering, and to the rear or to the side at the press of a key.
+
+- Steer along: the more you steer, the further the view turns into the curve (default up to 25 degrees) and smoothly returns when driving straight. The view starts and stops gently and never turns faster than the set maximum turning speed, so quick steering corrections do not make it twitch. Your own mouse look is kept.
+- Speed dependent: above an adjustable speed (default 20 km/h) the camera steers along much more slowly, so small corrections on the road do not make the view swing.
+- Look back: while the key is held, the view turns by 180 degrees.
+- Side glance: two keys turn the view to the left or right (default 90 degrees), e.g. at junctions.
+- Steer along on/off by key.
+
+Especially on large, wide or ultrawide monitors the view feels more natural: you see where the curve is heading instead of the side window.
+
+Only active in the interior view of the vehicle you are sitting in. Exterior cameras and walking stay as usual.
+
+Keys are not bound by default: ESC - Settings - Controls, "Curve View".
+
+All functions can be adjusted or switched off in game under ESC - Settings - General, section "Curve View": steer along on/off, view angle, smoothing, maximum turning speed, slower from speed, smoothing at high speed, direction, look back hold/toggle, side glance angle (or off), side glance hold/toggle, turning speed of the view keys. Settings apply immediately and are saved per player in modSettings/FS25_CurveView.xml.
+
+Multiplayer: yes. Like any mod it has to be active on the server; the camera effect itself is purely local and every player sets it up individually.
+
+Script mod, therefore PC and Mac only.]]></en>
+        <de><![CDATA[Die Innenkamera schaut beim Lenken mit in die Kurve und auf Tastendruck nach hinten oder zur Seite.
+
+- Mitlenken: Je stärker du einlenkst, desto weiter dreht sich der Blick in die Kurve (Standard bis 25 Grad). Beim Geradeausfahren kehrt er sanft zur Mitte zurück. Der Schwenk läuft weich an und aus und wird nie schneller als das eingestellte Schwenktempo, damit schnelle Lenkkorrekturen den Blick nicht zappeln lassen. Deine eigene Blickrichtung mit der Maus bleibt erhalten.
+- Tempoabhängig: Ab einer einstellbaren Geschwindigkeit (Standard 20 km/h) lenkt die Kamera deutlich träger mit, damit kleine Korrekturen auf der Straße den Blick nicht hin und her schwenken.
+- Nach hinten schauen: Solange die Taste gedrückt ist, dreht sich der Blick um 180 Grad.
+- Seitenblick: Zwei Tasten drehen den Blick nach links oder rechts (Standard 90 Grad), zum Beispiel an Kreuzungen.
+- Mitlenken an/aus per Taste.
+
+Gerade auf großen, breiten oder Ultrawide-Monitoren wirkt der Blick deutlich natürlicher: Du siehst, wohin die Kurve führt, statt auf die Seitenscheibe.
+
+Wirkt nur in der Innenansicht des Fahrzeugs, in dem du sitzt. Außenkameras und zu Fuß bleibt alles wie gewohnt.
+
+Die Tasten sind ab Werk nicht belegt: ESC - Einstellungen - Steuerung, „KurvenBlick“.
+
+Alle Funktionen lassen sich im Spiel unter ESC - Einstellungen - Allgemein, Abschnitt „KurvenBlick“ einstellen oder abschalten: Mitlenken an/aus, Blickwinkel, Trägheit, Max. Schwenktempo, Träger ab Tempo, Trägheit bei hohem Tempo, Richtung, Nach hinten halten/umschalten, Seitenblick-Winkel (oder aus), Seitenblick halten/umschalten, Drehtempo der Blicktasten. Die Einstellungen wirken sofort und werden je Spieler in modSettings/FS25_CurveView.xml gespeichert.
+
+Multiplayer: ja. Die Mod muss wie jede Mod auf dem Server aktiv sein; die Kamera-Wirkung selbst ist rein lokal, jeder Spieler stellt sie für sich ein.
+
+Script-Mod, daher nur für PC und Mac.]]></de>
+        <fr><![CDATA[En vue intérieure, la caméra regarde dans le virage quand vous braquez, et vers l'arrière ou sur le côté d'une simple touche.
+
+- Suivi du volant : plus vous braquez, plus la vue tourne vers l'intérieur du virage (jusqu'à 25 degrés par défaut), puis revient doucement au centre en ligne droite. Le mouvement démarre et s'arrête en douceur et ne dépasse jamais la vitesse de rotation réglée, pour que les corrections rapides du volant ne fassent pas trembler la vue. Votre propre regard à la souris est conservé.
+- Selon la vitesse : au-delà d'une vitesse réglable (20 km/h par défaut), la caméra suit le volant beaucoup plus lentement, pour que les petites corrections sur la route ne fassent pas osciller la vue.
+- Regarder en arrière : tant que la touche est maintenue, la vue pivote de 180 degrés.
+- Coup d'œil latéral : deux touches tournent la vue vers la gauche ou la droite (90 degrés par défaut), par exemple aux carrefours.
+- Suivi du volant activé/désactivé par touche.
+
+Sur les grands écrans, larges ou ultralarges, la vue paraît bien plus naturelle : vous voyez où mène le virage au lieu de la vitre latérale.
+
+Fonctionne uniquement en vue intérieure du véhicule dans lequel vous êtes assis. Les caméras extérieures et le jeu à pied ne sont pas concernés.
+
+Aucune touche n'est attribuée par défaut : ÉCHAP - Paramètres - Commandes, « Regard Virage ».
+
+Toutes les fonctions se règlent ou se désactivent en jeu dans ÉCHAP - Paramètres - Général, section « Regard Virage » : suivi du volant, angle de vue, inertie, vitesse de rotation max., plus lent à partir de, inertie à vitesse élevée, sens, touche arrière maintenir/basculer, angle du coup d'œil latéral (ou désactivé), touches latérales maintenir/basculer, vitesse de rotation des touches de vue. Les réglages s'appliquent immédiatement et sont enregistrés pour chaque joueur dans modSettings/FS25_CurveView.xml.
+
+Multijoueur : oui. Comme tout mod, il doit être actif sur le serveur ; l'effet de caméra reste purement local et chaque joueur le règle pour lui-même.
+
+Mod de script, donc uniquement pour PC et Mac.]]></fr>
+    </description>
+
+    <iconFilename>icon_CurveView.dds</iconFilename>
+
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="KurvenBlickMain.lua"/>
+        <sourceFile filename="KurvenBlickSettings.lua"/>
+    </extraSourceFiles>
+
+    <specializations>
+        <specialization name="kurvenBlick" className="KurvenBlickSpec" filename="KurvenBlickSpec.lua"/>
+    </specializations>
+
+    <actions>
+        <action name="KB_ZURUECK" category="VEHICLE" axisType="HALF"/>
+        <action name="KB_LINKS" category="VEHICLE" axisType="HALF"/>
+        <action name="KB_RECHTS" category="VEHICLE" axisType="HALF"/>
+        <action name="KB_MITLENKEN" category="VEHICLE" axisType="HALF"/>
+    </actions>
+
+    <helpLines>
+        <category title="$l10n_kb_help_category">
+            <page id="curveViewHelp" title="$l10n_kb_help_pageTitle" iconSliceId="firstSteps_startingEquipment">
+                <paragraph>
+                    <text text="$l10n_kb_help_intro" />
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_kb_help_keysTitle" />
+                    <text text="$l10n_kb_help_keys" />
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_kb_help_settingsTitle" />
+                    <text text="$l10n_kb_help_settings" />
+                </paragraph>
+                <paragraph>
+                    <title text="$l10n_kb_help_tipsTitle" />
+                    <text text="$l10n_kb_help_tips" />
+                </paragraph>
+            </page>
+        </category>
+    </helpLines>
+
+    <l10n>
+        <text name="kb_help_category">
+            <en>Curve View</en>
+            <de>KurvenBlick</de>
+            <fr>Regard Virage</fr>
+        </text>
+        <text name="kb_help_pageTitle">
+            <en>Camera in curves</en>
+            <de>Kamera in Kurven</de>
+            <fr>Caméra dans les virages</fr>
+        </text>
+        <text name="kb_help_intro">
+            <en>In the interior view the camera looks into the curve while you steer. The more you steer, the further it turns, and it returns smoothly when you drive straight again. It starts and stops gently, so quick steering corrections do not make the view twitch. Your own mouse look is kept. Exterior cameras and walking are not affected.</en>
+            <de>In der Innenansicht schaut die Kamera beim Lenken mit in die Kurve. Je stärker du einlenkst, desto weiter dreht sie sich, beim Geradeausfahren kehrt sie sanft zurück. Sie läuft weich an und aus, damit schnelle Lenkkorrekturen den Blick nicht zappeln lassen. Deine eigene Blickrichtung mit der Maus bleibt erhalten. Außenkameras und zu Fuß ist nichts betroffen.</de>
+            <fr>En vue intérieure, la caméra regarde dans le virage quand vous braquez. Plus vous braquez, plus elle tourne, puis elle revient doucement en ligne droite. Elle démarre et s'arrête en douceur, pour que les corrections rapides du volant ne fassent pas trembler la vue. Votre propre regard à la souris est conservé. Les caméras extérieures et le jeu à pied ne sont pas concernés.</fr>
+        </text>
+        <text name="kb_help_keysTitle">
+            <en>Keys</en>
+            <de>Tasten</de>
+            <fr>Touches</fr>
+        </text>
+        <text name="kb_help_keys">
+            <en>The keys are not bound by default. Assign them under Settings - Controls, entries starting with Curve View: look back (view turns 180 degrees), glance left, glance right, and steer along on/off.</en>
+            <de>Die Tasten sind ab Werk nicht belegt. Du belegst sie unter Einstellungen - Steuerung, Einträge mit KurvenBlick: nach hinten schauen (Blick dreht um 180 Grad), Seitenblick links, Seitenblick rechts und Mitlenken an/aus.</de>
+            <fr>Aucune touche n'est attribuée par défaut. Attribuez-les dans Paramètres - Commandes, entrées commençant par Regard Virage : regarder en arrière (la vue pivote de 180 degrés), coup d'œil à gauche, coup d'œil à droite et suivi du volant on/off.</fr>
+        </text>
+        <text name="kb_help_settingsTitle">
+            <en>Settings</en>
+            <de>Einstellungen</de>
+            <fr>Paramètres</fr>
+        </text>
+        <text name="kb_help_settings">
+            <en>Under Settings - General, section Curve View, every function can be adjusted or switched off: steer along on/off, view angle at full lock, smoothing, maximum turning speed, the speed from which it steers along more slowly and the smoothing used above it, direction, hold or toggle for the look back key, side glance angle (Off disables the side keys), hold or toggle for the side keys and the turning speed of the view keys. Settings apply immediately and are saved for you only.</en>
+            <de>Unter Einstellungen - Allgemein, Abschnitt KurvenBlick, lässt sich jede Funktion einstellen oder abschalten: Mitlenken an/aus, Blickwinkel bei vollem Einschlag, Trägheit, maximales Schwenktempo, ab welchem Tempo träger mitgelenkt wird und die Trägheit darüber, Richtung, Halten oder Umschalten für die Taste nach hinten, Seitenblick-Winkel (Aus schaltet die Seitentasten ab), Halten oder Umschalten für die Seitentasten und das Drehtempo der Blicktasten. Die Einstellungen wirken sofort und gelten nur für dich.</de>
+            <fr>Dans Paramètres - Général, section Regard Virage, chaque fonction se règle ou se désactive : suivi du volant, angle de vue au braquage maximal, inertie, vitesse de rotation maximale, la vitesse à partir de laquelle le suivi devient plus lent et l'inertie au-delà, sens, maintenir ou basculer pour la touche arrière, angle du coup d'œil latéral (Désactivé coupe les touches latérales), maintenir ou basculer pour les touches latérales et vitesse de rotation des touches de vue. Les réglages s'appliquent immédiatement et ne concernent que vous.</fr>
+        </text>
+        <text name="kb_help_tipsTitle">
+            <en>Tips</en>
+            <de>Tipps</de>
+            <fr>Conseils</fr>
+        </text>
+        <text name="kb_help_tips">
+            <en>If the view still feels too lively, raise the smoothing or lower the maximum turning speed. If the camera looks out of the curve instead of into it, set Direction to Inverted. On the road the view stays calm thanks to the slower steering above 20 km/h; set it to Off if you want the same response at every speed. Large and ultrawide monitors benefit the most from a bigger view angle.</en>
+            <de>Ist dir der Blick noch zu unruhig, erhöhe die Trägheit oder senke das maximale Schwenktempo. Schaut die Kamera aus der Kurve heraus statt hinein, stelle die Richtung auf Umgekehrt. Auf der Straße bleibt der Blick dank des trägeren Mitlenkens ab 20 km/h ruhig; stelle es auf Aus, wenn die Kamera bei jedem Tempo gleich reagieren soll. Große und Ultrawide-Monitore profitieren am meisten von einem größeren Blickwinkel.</de>
+            <fr>Si la vue reste trop vive, augmentez l'inertie ou baissez la vitesse de rotation maximale. Si la caméra regarde vers l'extérieur du virage, réglez le sens sur Inversé. Sur la route, la vue reste calme grâce au suivi plus lent au-delà de 20 km/h ; réglez-le sur Désactivé pour la même réaction à toutes les vitesses. Les grands écrans et les écrans ultralarges profitent le plus d'un angle de vue plus grand.</fr>
+        </text>
+        <text name="input_KB_ZURUECK">
+            <en>Curve View: look back</en>
+            <de>KurvenBlick: nach hinten schauen</de>
+            <fr>Regard Virage : regarder en arrière</fr>
+        </text>
+        <text name="input_KB_LINKS">
+            <en>Curve View: glance left</en>
+            <de>KurvenBlick: Seitenblick links</de>
+            <fr>Regard Virage : coup d'œil à gauche</fr>
+        </text>
+        <text name="input_KB_RECHTS">
+            <en>Curve View: glance right</en>
+            <de>KurvenBlick: Seitenblick rechts</de>
+            <fr>Regard Virage : coup d'œil à droite</fr>
+        </text>
+        <text name="input_KB_MITLENKEN">
+            <en>Curve View: steer along on/off</en>
+            <de>KurvenBlick: Mitlenken an/aus</de>
+            <fr>Regard Virage : suivi du volant on/off</fr>
+        </text>
+        <text name="kb_mitlenken_an">
+            <en>Curve View: camera steers along</en>
+            <de>KurvenBlick: Kamera lenkt mit</de>
+            <fr>Regard Virage : la caméra suit le volant</fr>
+        </text>
+        <text name="kb_mitlenken_aus">
+            <en>Curve View: steer along off</en>
+            <de>KurvenBlick: Mitlenken aus</de>
+            <fr>Regard Virage : suivi du volant désactivé</fr>
+        </text>
+        <text name="kb_abschnitt">
+            <en>Curve View</en>
+            <de>KurvenBlick</de>
+            <fr>Regard Virage</fr>
+        </text>
+        <text name="kb_opt_mitlenken">
+            <en>Camera steers along</en>
+            <de>Kamera lenkt mit</de>
+            <fr>La caméra suit le volant</fr>
+        </text>
+        <text name="kb_tip_mitlenken">
+            <en>Interior camera looks into the curve while steering</en>
+            <de>Innenkamera schaut beim Lenken in die Kurve</de>
+            <fr>La caméra intérieure regarde dans le virage quand vous braquez</fr>
+        </text>
+        <text name="kb_opt_winkel">
+            <en>View angle at full lock</en>
+            <de>Blickwinkel bei vollem Einschlag</de>
+            <fr>Angle de vue au braquage maximal</fr>
+        </text>
+        <text name="kb_tip_winkel">
+            <en>How far the camera turns into the curve at full steering lock</en>
+            <de>Wie weit die Kamera bei vollem Lenkeinschlag in die Kurve schaut</de>
+            <fr>Jusqu'où la caméra tourne dans le virage au braquage maximal</fr>
+        </text>
+        <text name="kb_opt_traege">
+            <en>Steer along smoothing</en>
+            <de>Trägheit Mitlenken</de>
+            <fr>Inertie du suivi</fr>
+        </text>
+        <text name="kb_tip_traege">
+            <en>Lower = follows the steering instantly, higher = turns more smoothly</en>
+            <de>Kleiner = folgt dem Lenkrad sofort, größer = schwenkt ruhiger</de>
+            <fr>Plus bas = suit le volant immédiatement, plus haut = tourne plus doucement</fr>
+        </text>
+        <text name="kb_opt_schwenk">
+            <en>Maximum turning speed</en>
+            <de>Max. Schwenktempo</de>
+            <fr>Vitesse de rotation max.</fr>
+        </text>
+        <text name="kb_tip_schwenk">
+            <en>The camera never turns faster than this while steering along, however quickly you steer. Off = no limit</en>
+            <de>Schneller als so dreht die Kamera beim Mitlenken nie, egal wie schnell du lenkst. Aus = ohne Grenze</de>
+            <fr>En suivant le volant, la caméra ne tourne jamais plus vite, quelle que soit la vitesse de braquage. Désactivé = sans limite</fr>
+        </text>
+        <text name="kb_opt_schnellab">
+            <en>Slower steer along from</en>
+            <de>Träger mitlenken ab</de>
+            <fr>Suivi plus lent à partir de</fr>
+        </text>
+        <text name="kb_tip_schnellab">
+            <en>Above this speed the camera steers along with the smoothing below instead of the normal one. Blended smoothly 5 km/h around this speed</en>
+            <de>Über diesem Tempo lenkt die Kamera mit der Trägheit darunter statt der normalen mit. 5 km/h um dieses Tempo herum wird sanft übergeblendet</de>
+            <fr>Au-delà de cette vitesse, la caméra utilise l'inertie ci-dessous au lieu de l'inertie normale. Transition douce à 5 km/h autour de cette vitesse</fr>
+        </text>
+        <text name="kb_opt_schnellzt">
+            <en>Smoothing at high speed</en>
+            <de>Trägheit bei hohem Tempo</de>
+            <fr>Inertie à vitesse élevée</fr>
+        </text>
+        <text name="kb_tip_schnellzt">
+            <en>How slowly the camera follows the steering above the set speed. Higher = calmer</en>
+            <de>Wie träge die Kamera über dem eingestellten Tempo dem Lenkrad folgt. Größer = ruhiger</de>
+            <fr>Lenteur avec laquelle la caméra suit le volant au-delà de la vitesse réglée. Plus haut = plus calme</fr>
+        </text>
+        <text name="kb_opt_zmodus">
+            <en>Look back key</en>
+            <de>Taste nach hinten schauen</de>
+            <fr>Touche regarder en arrière</fr>
+        </text>
+        <text name="kb_tip_zmodus">
+            <en>Hold: only while pressed. Toggle: press once to turn, again to return</en>
+            <de>Halten: nur solange gedrückt. Umschalten: einmal drücken hin, nochmal zurück</de>
+            <fr>Maintenir : seulement tant que la touche est enfoncée. Basculer : un appui pour tourner, un autre pour revenir</fr>
+        </text>
+        <text name="kb_opt_seite">
+            <en>Side glance angle</en>
+            <de>Seitenblick-Winkel</de>
+            <fr>Angle du coup d'œil latéral</fr>
+        </text>
+        <text name="kb_tip_seite">
+            <en>How far the side glance keys turn the view to the left or right. Off disables both keys</en>
+            <de>Wie weit die Seitenblick-Tasten den Blick nach links oder rechts drehen. Aus schaltet beide Tasten ab</de>
+            <fr>Jusqu'où les touches latérales tournent la vue à gauche ou à droite. Désactivé coupe les deux touches</fr>
+        </text>
+        <text name="kb_opt_smodus">
+            <en>Side glance keys</en>
+            <de>Tasten Seitenblick</de>
+            <fr>Touches coup d'œil latéral</fr>
+        </text>
+        <text name="kb_tip_smodus">
+            <en>Hold: only while pressed. Toggle: press once to turn, again to return</en>
+            <de>Halten: nur solange gedrückt. Umschalten: einmal drücken hin, nochmal zurück</de>
+            <fr>Maintenir : seulement tant que la touche est enfoncée. Basculer : un appui pour tourner, un autre pour revenir</fr>
+        </text>
+        <text name="kb_opt_ztempo">
+            <en>View keys turning speed</en>
+            <de>Drehtempo Blicktasten</de>
+            <fr>Vitesse de rotation des touches de vue</fr>
+        </text>
+        <text name="kb_tip_ztempo">
+            <en>How fast the view turns to the rear or to the side. Higher = slower and softer</en>
+            <de>Wie schnell sich der Blick nach hinten oder zur Seite dreht. Größer = langsamer und weicher</de>
+            <fr>Vitesse à laquelle la vue tourne vers l'arrière ou sur le côté. Plus haut = plus lent et plus doux</fr>
+        </text>
+        <text name="kb_opt_richtung">
+            <en>Steer along direction</en>
+            <de>Richtung Mitlenken</de>
+            <fr>Sens du suivi</fr>
+        </text>
+        <text name="kb_tip_richtung">
+            <en>Inverted, if the camera looks out of the curve</en>
+            <de>Umgekehrt, falls die Kamera aus der Kurve heraus schaut</de>
+            <fr>Inversé, si la caméra regarde vers l'extérieur du virage</fr>
+        </text>
+        <text name="kb_aus">
+            <en>Off</en>
+            <de>Aus</de>
+            <fr>Désactivé</fr>
+        </text>
+        <text name="kb_an">
+            <en>On</en>
+            <de>An</de>
+            <fr>Activé</fr>
+        </text>
+        <text name="kb_halten">
+            <en>Hold</en>
+            <de>Halten</de>
+            <fr>Maintenir</fr>
+        </text>
+        <text name="kb_umschalten">
+            <en>Toggle</en>
+            <de>Umschalten</de>
+            <fr>Basculer</fr>
+        </text>
+        <text name="kb_normal">
+            <en>Normal</en>
+            <de>Normal</de>
+            <fr>Normal</fr>
+        </text>
+        <text name="kb_umgekehrt">
+            <en>Inverted</en>
+            <de>Umgekehrt</de>
+            <fr>Inversé</fr>
+        </text>
+    </l10n>
+</modDesc>
