@@ -31,6 +31,16 @@ Mods-Ordner legen:
 
 Auf einem Dedicated Server gehoert sie in dessen Mods-Ordner.
 
+### Umstieg vom alten KurvenBlick
+
+Die Mod hieß früher FS25_KurvenBlick. Die alte ZIP vorher aus dem
+Mods-Ordner (und vom Server) löschen, sonst laufen beide gleichzeitig und
+kommen sich in die Quere. Die alten Einstellungen werden nicht übernommen,
+Curve View startet mit den Werkswerten. Ein neues Savegame braucht es
+nicht, die Mod speichert nichts im Spielstand - beim Laden einfach Curve
+View statt KurvenBlick anhaken. Im Mehrspieler müssen Server und alle
+Spieler dieselbe Version haben.
+
 ## Stand
 
 Version 1.0.0.0, gebaut gegen descVersion 113.
